@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cart</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="index.html"><span class="brand-badge"></span>FoodDelivery</a>
+        <div class="nav-links">
+          <a class="btn" href="orders.html">Orders</a>
+          <a class="btn" href="profile.html">Profile</a>
+          <button class="btn" id="logoutBtn">Logout</button>
+          <a class="btn primary" href="login.html" id="loginBtn">Login</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="split">
+        <div class="card panel">
+          <div class="section-title">Your cart</div>
+          <div id="items" class="list"></div>
+        </div>
+
+        <div class="card panel">
+          <div class="section-title">Checkout</div>
+          <div id="summary" class="small"></div>
+          <div class="line"></div>
+
+          <div class="small">Delivery address</div>
+          <input class="input" id="address" placeholder="House no, street, city..." style="margin-top: 10px" />
+
+          <div class="line"></div>
+          <div class="small">Payment</div>
+          <select class="input select" id="payment" style="margin-top: 10px">
+            <option value="COD">Cash on Delivery</option>
+            <option value="UPI">UPI</option>
+            <option value="CARD">Card</option>
+          </select>
+
+          <div class="line"></div>
+          <button class="btn primary" id="placeBtn">Place order</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="./js/cart.js"></script>
+  </body>
+</html>
+

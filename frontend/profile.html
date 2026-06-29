@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Profile</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="index.html"><span class="brand-badge"></span>FoodDelivery</a>
+        <div class="nav-links">
+          <a class="btn" href="cart.html">Cart</a>
+          <a class="btn" href="orders.html">Orders</a>
+          <button class="btn" id="logoutBtn">Logout</button>
+          <a class="btn primary" href="login.html" id="loginBtn">Login</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="card panel">
+        <div class="section-title">Profile</div>
+        <div class="row">
+          <input class="input" id="name" placeholder="Name" />
+          <input class="input" id="phone" placeholder="Phone" />
+        </div>
+        <div class="row" style="margin-top: 12px">
+          <input class="input" id="address" placeholder="Address" />
+        </div>
+        <div class="line"></div>
+        <button class="btn primary" id="saveBtn">Save</button>
+        <div class="small" id="emailLine" style="margin-top: 10px"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+    <script type="module" src="./js/profile.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Food Delivery</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="nav">
+      <div class="nav-inner">
+        <a class="brand" href="index.html"><span class="brand-badge"></span>FoodDelivery</a>
+        <div class="nav-links">
+          <a class="btn" href="cart.html">Cart</a>
+          <a class="btn" href="orders.html">Orders</a>
+          <a class="btn" href="profile.html">Profile</a>
+          <button class="btn" id="logoutBtn">Logout</button>
+          <a class="btn primary" href="login.html" id="loginBtn">Login</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero">
+      <h1>Discover restaurants near you</h1>
+      <p>Search, filter, add to cart, checkout, track orders — Zomato-like flow in Vanilla JS.</p>
+
+      <div class="container" style="padding: 0">
+        <div class="row">
+          <input class="input" id="search" placeholder="Search restaurants..." />
+          <select class="input select" id="cuisine">
+            <option value="">All cuisines</option>
+            <option>North Indian</option>
+            <option>Italian</option>
+            <option>Japanese</option>
+            <option>Healthy</option>
+          </select>
+          <select class="input select" id="minRating">
+            <option value="">Any rating</option>
+            <option value="4">4+</option>
+            <option value="4.5">4.5+</option>
+          </select>
+          <button class="btn primary" id="applyBtn">Apply</button>
+        </div>
+
+        <div class="section-title">Restaurants</div>
+        <div id="list" class="grid"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast"></div>
+
+    <script type="module" src="./js/index.js"></script>
+  </body>
+</html>
+

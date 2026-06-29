@@ -1,0 +1,45 @@
+<script>
+
+  const params = new URLSearchParams(window.location.search);
+  const id = params.get("id");
+  
+  const title = document.getElementById("restaurantTitle");
+  const menu = document.getElementById("menu");
+  
+  if(id == "1"){
+  
+    title.innerText = "Pizza Hut Menu";
+  
+    menu.innerHTML = `
+    Veg Pizza - ₹199 <button>Add</button><br>
+    Cheese Pizza - ₹249 <button>Add</button><br>
+    Garlic Bread - ₹149 <button>Add</button>
+    `;
+  
+  }
+  
+  else if(id == "2"){
+  
+    title.innerText = "Burger King Menu";
+  
+    menu.innerHTML = `
+    Veg Burger - ₹99 <button>Add</button><br>
+    Cheese Burger - ₹129 <button>Add</button><br>
+    French Fries - ₹79 <button>Add</button>
+    `;
+  
+  }
+  
+  else if(id == "3"){
+  
+    title.innerText = "Biryani House Menu";
+  
+    menu.innerHTML = `
+    Chicken Biryani - ₹199 <button>Add</button><br>
+    Veg Biryani - ₹149 <button>Add</button><br>
+    Paneer Biryani - ₹179 <button>Add</button>
+    `;
+  
+  }
+  
+  </script>
